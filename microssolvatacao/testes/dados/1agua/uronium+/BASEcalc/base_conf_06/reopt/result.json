@@ -1,0 +1,18 @@
+{
+  "conformer": "base_conf_06",
+  "source": "A",
+  "start": "xtbhess",
+  "attempts": 1,
+  "imag_remaining": false,
+  "proton_transfer": "OK",
+  "proton_transfer_detail": "",
+  "E_ORCA": -301.689548024821,
+  "E_GFN": -19.207700474413,
+  "G_GFN": -19.157503699679,
+  "missing_atom_charge": null,
+  "bonded_atom_charge": -0.602942,
+  "bond_order": null,
+  "status": "OK",
+  "notes": "",
+  "date": "2026-12-20 22:49:40"
+}

@@ -1,0 +1,10 @@
+{
+  "acid_h_index": 9,
+  "acid_h_symbol": "H",
+  "acid_bonded_atom_index": 3,
+  "acid_bonded_atom_symbol": "O",
+  "base_bonded_atom_index": 3,
+  "base_bonded_atom_symbol": "O",
+  "mapping_method": "order_topology",
+  "note": "Indices are 1-based in the original xyz atom order"
+}

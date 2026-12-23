@@ -1,0 +1,3 @@
+Molecule,acid_valid_conformers,base_valid_conformers,acid_proton_transfer,base_proton_transfer,status,notes
+hno3,0,2,1,0,FAILED_NO_VALID_ACID_CONFORMERS,no valid acid conformers
+uronium+,2,7,0,0,VALID,

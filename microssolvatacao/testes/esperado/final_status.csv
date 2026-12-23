@@ -1,0 +1,3 @@
+Molecule,acid_valid_conformers,base_valid_conformers,acid_proton_transfer,base_proton_transfer,status,notes,acid_source,base_source,Fora da validade
+hno3,2,1,0,0,VALID,acid: fluxo B (1 com transferência no A),B,A,não
+uronium+,2,4,0,0,VALID,,A,A,não

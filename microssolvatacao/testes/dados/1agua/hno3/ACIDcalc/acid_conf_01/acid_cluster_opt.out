@@ -1,0 +1,34 @@
+[trecho] só as linhas que os scripts leem, copiadas da saída original do xtb
+   * xtb version 6.7.1
+        Free energy shift                  1.0808E-03 Eh       6.7819E-01 kcal/mol
+         :: total energy             -20.613636027294 Eh    ::
+ * total energy  :   -20.6136360 Eh     change       -0.7567280E-12 Eh
+ * total energy  :   -20.6144951 Eh     change       -0.8590782E-03 Eh
+ * total energy  :   -20.6148138 Eh     change       -0.3187114E-03 Eh
+ * total energy  :   -20.6152927 Eh     change       -0.4789260E-03 Eh
+ * total energy  :   -20.6156371 Eh     change       -0.3443775E-03 Eh
+ * total energy  :   -20.6158177 Eh     change       -0.1806285E-03 Eh
+ * total energy  :   -20.6158658 Eh     change       -0.4808954E-04 Eh
+ * total energy  :   -20.6159417 Eh     change       -0.7587433E-04 Eh
+ * total energy  :   -20.6159839 Eh     change       -0.4223077E-04 Eh
+ * total energy  :   -20.6161859 Eh     change       -0.2019303E-03 Eh
+ * total energy  :   -20.6170878 Eh     change       -0.9019381E-03 Eh
+ * total energy  :   -20.5509376 Eh     change        0.6615023E-01 Eh
+ * total energy  :   -20.6126106 Eh     change       -0.6167304E-01 Eh
+ * total energy  :   -20.6053351 Eh     change        0.7275539E-02 Eh
+ * total energy  :   -20.6140992 Eh     change       -0.8764068E-02 Eh
+ * total energy  :   -20.6183654 Eh     change       -0.4266273E-02 Eh
+ * total energy  :   -20.6192162 Eh     change       -0.8507687E-03 Eh
+ * total energy  :   -20.6197753 Eh     change       -0.5590655E-03 Eh
+ * total energy  :   -20.6202482 Eh     change       -0.4729647E-03 Eh
+ * total energy  :   -20.6206407 Eh     change       -0.3924354E-03 Eh
+ * total energy  :   -20.6207388 Eh     change       -0.9813062E-04 Eh
+ * total energy  :   -20.6207850 Eh     change       -0.4616984E-04 Eh
+ * total energy  :   -20.6199412 Eh     change        0.8437281E-03 Eh
+ * total energy  :   -20.6208065 Eh     change       -0.8653145E-03 Eh
+ * total energy  :   -20.6208116 Eh     change       -0.5042740E-05 Eh
+ * total energy  :   -20.6208142 Eh     change       -0.2597651E-05 Eh
+ * total energy  :   -20.6208151 Eh     change       -0.9177047E-06 Eh
+ total energy gain   :        -0.0071791 Eh       -4.5049 kcal/mol
+         :: total energy             -20.620815104892 Eh    ::
+          | TOTAL ENERGY              -20.620815104892 Eh   |

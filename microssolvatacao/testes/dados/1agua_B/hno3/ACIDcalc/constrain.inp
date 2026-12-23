@@ -1,0 +1,4 @@
+$constrain
+   force constant=0.5
+   distance: 5, 3, 0.9857
+$end

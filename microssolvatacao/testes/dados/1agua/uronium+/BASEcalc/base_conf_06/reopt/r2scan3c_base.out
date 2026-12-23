@@ -1,0 +1,42 @@
+[trecho] só as linhas que os scripts leem, copiadas da saída original do ORCA
+                         Program Version 6.0.1  -  RELEASE   -
+
+MULLIKEN OVERLAP CHARGES
+------------------------
+B(  0-N ,  1-C ) :   0.6063 B(  0-N ,  2-O ) :  -0.2636 B(  0-N ,  3-N ) :  -0.3857 
+B(  0-N ,  4-H ) :   0.6840 B(  0-N ,  5-H ) :   0.7436 B(  1-C ,  2-O ) :   1.3678 
+B(  1-C ,  3-N ) :   0.6890 B(  2-O ,  3-N ) :  -0.2921 B(  3-N ,  6-H ) :   0.7136 
+B(  3-N ,  7-H ) :   0.7266 B(  4-H ,  5-H ) :  -0.0554 B(  8-O ,  9-H ) :   0.6384 
+B(  8-O , 10-H ) :   0.6386 
+
+
+                      *****************************
+                      * MAYER POPULATION ANALYSIS *
+                      *****************************
+
+  NA   - Mulliken gross atomic population
+  ZA   - Total nuclear charge
+  QA   - Mulliken gross atomic charge
+  VA   - Mayer's total valence
+  BVA  - Mayer's bonded valence
+  FA   - Mayer's free valence
+
+  ATOM       NA         ZA         QA         VA         BVA        FA
+  0 N      7.4760     7.0000    -0.4760     3.0357     3.0357     0.0000
+  1 C      5.6742     6.0000     0.3258     4.2853     4.2853    -0.0000
+  2 O      8.6001     8.0000    -0.6001     1.8799     1.8799    -0.0000
+  3 N      7.4956     7.0000    -0.4956     2.9978     2.9978    -0.0000
+  4 H      0.6852     1.0000     0.3148     0.8930     0.8930     0.0000
+  5 H      0.6997     1.0000     0.3003     0.9104     0.9104     0.0000
+  6 H      0.6925     1.0000     0.3075     0.9073     0.9073    -0.0000
+  7 H      0.6950     1.0000     0.3050     0.9105     0.9105    -0.0000
+  8 O      8.6961     8.0000    -0.6961     1.7934     1.7934     0.0000
+  9 H      0.6428     1.0000     0.3572     0.8866     0.8866     0.0000
+ 10 H      0.6428     1.0000     0.3572     0.8868     0.8868     0.0000
+
+  Mayer bond orders larger than 0.100000
+B(  0-N ,  1-C ) :   1.2001 B(  0-N ,  4-H ) :   0.8777 B(  0-N ,  5-H ) :   0.8970 
+B(  1-C ,  2-O ) :   1.8501 B(  1-C ,  3-N ) :   1.1906 B(  3-N ,  6-H ) :   0.8876 
+B(  3-N ,  7-H ) :   0.8925 B(  8-O ,  9-H ) :   0.8795 B(  8-O , 10-H ) :   0.8796 
+
+FINAL SINGLE POINT ENERGY      -301.689548024821

@@ -1,0 +1,14 @@
+[trecho] só as linhas que os scripts leem, copiadas da saída original do xtb
+   * xtb version 6.7.1
+        Free energy shift                  1.0808E-03 Eh       6.7819E-01 kcal/mol
+         :: total energy             -20.614033786126 Eh    ::
+ * total energy  :   -20.6140338 Eh     change       -0.1989520E-11 Eh
+ * total energy  :   -20.6141592 Eh     change       -0.1254385E-03 Eh
+ * total energy  :   -20.6141676 Eh     change       -0.8406110E-05 Eh
+ * total energy  :   -20.6141613 Eh     change        0.6337132E-05 Eh
+ * total energy  :   -20.6141708 Eh     change       -0.9468166E-05 Eh
+ * total energy  :   -20.6141721 Eh     change       -0.1378502E-05 Eh
+ * total energy  :   -20.6141722 Eh     change       -0.7572761E-07 Eh
+ total energy gain   :        -0.0001384 Eh       -0.0869 kcal/mol
+         :: total energy             -20.614172216022 Eh    ::
+          | TOTAL ENERGY              -20.614172216022 Eh   |

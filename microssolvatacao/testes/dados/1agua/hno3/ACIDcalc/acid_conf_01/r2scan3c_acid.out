@@ -1,0 +1,38 @@
+[trecho] só as linhas que os scripts leem, copiadas da saída original do ORCA
+                         Program Version 6.0.1  -  RELEASE   -
+
+MULLIKEN OVERLAP CHARGES
+------------------------
+B(  0-N ,  1-O ) :   1.3060 B(  0-N ,  2-O ) :   0.9844 B(  0-N ,  3-O ) :   1.2151 
+B(  1-O ,  2-O ) :  -0.2005 B(  1-O ,  3-O ) :  -0.1853 B(  2-O ,  3-O ) :  -0.3398 
+B(  2-O ,  4-H ) :   0.1719 B(  2-O ,  5-O ) :  -0.1364 B(  4-H ,  5-O ) :   0.4607 
+B(  5-O ,  6-H ) :   0.6012 B(  5-O ,  7-H ) :   0.6099 
+
+
+                      *****************************
+                      * MAYER POPULATION ANALYSIS *
+                      *****************************
+
+  NA   - Mulliken gross atomic population
+  ZA   - Total nuclear charge
+  QA   - Mulliken gross atomic charge
+  VA   - Mayer's total valence
+  BVA  - Mayer's bonded valence
+  FA   - Mayer's free valence
+
+  ATOM       NA         ZA         QA         VA         BVA        FA
+  0 N      6.9575     7.0000     0.0425     5.2676     5.2676     0.0000
+  1 O      8.3214     8.0000    -0.3214     2.1523     2.1523     0.0000
+  2 O      8.3222     8.0000    -0.3222     1.9586     1.9586     0.0000
+  3 O      8.2929     8.0000    -0.2929     2.0666     2.0666     0.0000
+  4 H      0.5489     1.0000     0.4511     0.8375     0.8375     0.0000
+  5 O      8.4349     8.0000    -0.4349     2.2407     2.2407     0.0000
+  6 H      0.5636     1.0000     0.4364     0.8279     0.8279    -0.0000
+  7 H      0.5585     1.0000     0.4415     0.8144     0.8144     0.0000
+
+  Mayer bond orders larger than 0.100000
+B(  0-N ,  1-O ) :   1.8786 B(  0-N ,  2-O ) :   1.5790 B(  0-N ,  3-O ) :   1.7952 
+B(  1-O ,  2-O ) :   0.1175 B(  1-O ,  3-O ) :   0.1504 B(  2-O ,  4-H ) :   0.1790 
+B(  4-H ,  5-O ) :   0.6396 B(  5-O ,  6-H ) :   0.7960 B(  5-O ,  7-H ) :   0.8033 
+
+FINAL SINGLE POINT ENERGY      -357.306103851922
