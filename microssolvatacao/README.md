@@ -119,5 +119,4 @@ As saídas `.out` foram cortadas e só têm as linhas que os scripts leem.
 `testes/esperado/` traz os CSVs que o teste compara: os resumos dos fluxos A e B, o
 ensemble confôrmero por confôrmero e o resultado final.
 
-> **Atenção:** os valores da base do `hno3` em `testes/esperado/` usam só 2 dos 21
-> confôrmeros, para o teste ficar pequeno. Eles **não** são resultados para citar.
+> **Atenção:** os valores da base do `hno3` em `testes/esperado/` usam só 2 conformeros
