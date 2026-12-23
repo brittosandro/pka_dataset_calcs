@@ -7,6 +7,25 @@ Protocolo: geometria, busca de confôrmeros e frequências em GFN2-xTB/ALPB(águ
 energia eletrônica em r2SCAN-3c/SMD(água). O resultado é a energia livre de
 ensemble de cada ácido e de cada base.
 
+## Testar sem instalar os programas de química
+
+Só precisa de Python 3.8 ou mais novo, sem nenhum pacote extra. Na raiz do repositório:
+
+```bash
+python3 microssolvatacao/testes/test_leitura.py
+```
+
+O fim esperado é `Ran 9 tests` e `OK`. O teste confere:
+
+- a leitura das energias, cargas e ordens de ligação nas saídas do xtb e do ORCA;
+- a detecção de transferência de próton e a identificação do H removido;
+- as restrições e a geometria inicial do fluxo B;
+- a escolha dos confôrmeros a reotimizar;
+- os resumos dos fluxos A e B e o ensemble final, com duplicatas e frequências imaginárias.
+
+Ele trabalha numa cópia temporária dos dados e **não** refaz os cálculos quânticos.
+Os arquivos usados estão descritos em [Dados do teste](#dados-do-teste).
+
 ## Programas usados
 
 | Programa | Versão | Uso |
@@ -83,3 +102,22 @@ molécula em `$S/FINAL/all_dissociation_status.csv`. O fluxo A com as 82 molécu
 cerca de 21 h com 1 água e 50 h com 2 águas.
 
 A carga vem do nome do arquivo: `x+.xyz` é cátion, `x-.xyz` é ânion e `x.xyz` é neutro.
+
+## Dados do teste
+
+`testes/dados/` traz trechos de cálculos reais com 1 água:
+
+| Pasta | Conteúdo |
+| --- | --- |
+| `1agua/uronium+` | todos os confôrmeros do ácido e da base, com duplicatas, uma reotimização e um confôrmero removido por frequência imaginária |
+| `1agua/hno3` | o ácido no fluxo A, em que transferiu o próton para a água, e 2 dos 21 confôrmeros da base |
+| `1agua_B/hno3` | o ácido no fluxo B, com o próton restrito |
+| `nh3_transferencia` | uma base que arrancou um H da água |
+
+As saídas `.out` foram cortadas e só têm as linhas que os scripts leem.
+
+`testes/esperado/` traz os CSVs que o teste compara: os resumos dos fluxos A e B, o
+ensemble confôrmero por confôrmero e o resultado final.
+
+> **Atenção:** os valores da base do `hno3` em `testes/esperado/` usam só 2 dos 21
+> confôrmeros, para o teste ficar pequeno. Eles **não** são resultados para citar.

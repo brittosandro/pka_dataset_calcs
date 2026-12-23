@@ -8,7 +8,7 @@ descrição e estudo teórico do pKa.
 - Dados experimentais (`PKA74_exp.csv`)
 - Geometrias iniciais das moléculas (`PKA74.zip`)
 - Scripts de cálculo de energias (`calc_energias.sh`, `calc_energias_microsolvatada.sh`)
-- Microssolvatação com 0, 1 ou 2 águas explícitas: [`microssolvatacao/`](microssolvatacao/)
+- Microssolvatação com 0, 1 ou 2 águas explícitas, com teste: [`microssolvatacao/`](microssolvatacao/)
 
 ## Metodologia
 
